@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #fafafa;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #7b113a;
+}
+
+h2 {
+    color: #444;
+    margin-top: 15px;
+}
+
+.botones button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #7b113a;
+    color: white;
+    cursor: pointer;
+}
+
+.botones button:hover {
+    background-color: #a83254;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.item {
+    background: #eee;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#imagen img {
+    margin-top: 15px;
+    max-width: 200px;
+    border-radius: 12px;
+}
